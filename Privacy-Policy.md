@@ -1,4 +1,4 @@
-This privacy policy governs your use of the software application Match The 'Moji for mobile devices. This privacy policy was last updated on November 20, 2022. Our privacy policy may change from time to time for any reason. If we make any material changes to our policies, we will place a prominent notice on our website or application. If you have any questions or concerns about our privacy policies, feel free to contact us at any time.
+This privacy policy governs your use of the software application Match The 'Moji for mobile devices. This privacy policy was last updated on November 22, 2022. Our privacy policy may change from time to time for any reason. If we make any material changes to our policies, we will place a prominent notice on our website or application. If you have any questions or concerns about our privacy policies, feel free to contact us at any time.
 
 Match the 'Moji is an augmented reality game played by matching your facial expressions to the facial expressions of emoji's on screen!
 
